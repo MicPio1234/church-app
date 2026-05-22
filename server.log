@@ -1,0 +1,4 @@
+127.0.0.1 - - [22/May/2026 00:12:54] code 404, message File not found
+127.0.0.1 - - [22/May/2026 00:12:54] "GET / HTTP/1.1" 404 -
+127.0.0.1 - - [22/May/2026 01:56:50] code 404, message File not found
+127.0.0.1 - - [22/May/2026 01:56:50] "GET / HTTP/1.1" 404 -
